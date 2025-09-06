@@ -1,0 +1,40 @@
+body {
+  background-color: #222;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  justify-items: center;
+}
+
+.card {
+  background: #333;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  width: 220px;
+}
+
+.card h2 {
+  text-transform: lowercase;
+  font-weight: bold;
+}
+
+.card img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #ddd;
+}
